@@ -1,16 +1,25 @@
-## Hi there 👋
+<p align="center"><img src="https://raw.githubusercontent.com/Arielxit/Arielxit/main/assets/banner.svg" alt="Capa RE_MOD_STUDIOS para Minecraft Bedrock" width="100%"></p>
 
-<!--
-**Arielxit/Arielxit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Olá! Somos a RE_MOD_STUDIOS 👋</h1>
 
-Here are some ideas to get you started:
+<p align="center">Criamos add-ons e scripts para Minecraft Bedrock.</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Sobre o projeto
+
+Aqui compartilho meus projetos para Minecraft Bedrock, com foco em ferramentas úteis para mundos e servidores.
+
+## Projeto em destaque
+
+<a href="https://github.com/Arielxit/Limpeza-Automatica"><img src="https://raw.githubusercontent.com/Arielxit/Arielxit/main/assets/limpeza.svg" alt="Limpeza Automática, versão 1.1" width="100%"></a>
+
+**Limpeza Automática** remove itens largados a cada 30 minutos para ajudar a reduzir o acúmulo no mundo.
+
+[Ver projeto no GitHub](https://github.com/Arielxit/Limpeza-Automatica) · [Baixar no CurseForge](https://www.curseforge.com/minecraft-bedrock/scripts/limpeza-automatica)
+
+## O que você encontra aqui
+
+- Add-ons para Minecraft Bedrock
+- Scripts e pacotes de comportamento
+- Instruções de instalação para mundos e Realms
+
+<p align="center">RE_MOD_STUDIOS · Minecraft Bedrock</p>
